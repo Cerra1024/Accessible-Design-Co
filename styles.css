@@ -1,8 +1,32 @@
 *{
     marin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
+.main-header{
+    background-color:#96E6B3 ;
+    padding:15px 0;
+}
+
+.container{
+    max-width: 1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:0 20px;
+}
+
+.logo-area img{
+    height:60px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
 body {
     font-family: Arial, Helvetica, sans-serif;
 }
