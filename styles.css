@@ -166,7 +166,7 @@ html {
     flex-direction: column;
 }
 
-.contact-logo img {
+.contact-header img {
     height: 80px;
     width:auto;
     margin-bottom: 20px;
