@@ -45,6 +45,11 @@ html {
     gap:15px;
 }
 
+.nav-links a {
+    text-decoration: none;
+    color: #2c4c64;
+}
+
 .hero{
     background-image: url('hero.jpg');
     background-size: cover;
@@ -77,8 +82,9 @@ html {
 }
 
 .hero-subtext {
-    font-size: 1.5rem;
-    color: #252627;
+    font-size: 1.75rem;
+    color: #1a6129;
+    font-weight: bold;
     text-align: center;
     margin-bottom: 50px;
 }
